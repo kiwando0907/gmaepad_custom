@@ -1,14 +1,6 @@
 .controller.xbox {
-  filter: sepia(0.82) hue-rotate(308deg) saturate(2.1) brightness(0.68) !important;
-}
-
-.controller.xbox .button,
-.controller.xbox .bumper,
-.controller.xbox .dpad,
-.controller.xbox .trigger,
-.controller.xbox .stick,
-.controller.xbox .abxy,
-.controller.xbox .arrows,
-.controller.xbox .stick-container {
-  filter: brightness(1.47) saturate(0.48) hue-rotate(-308deg) sepia(0) !important;
+  background-image: url("https://raw.githubusercontent.com/kiwando0907/gmaepad_custom/refs/heads/main/base.svg") !important;
+  background-repeat: no-repeat !important;
+  background-position: center center !important;
+  background-size: contain !important;
 }
