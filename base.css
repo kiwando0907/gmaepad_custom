@@ -1,15 +1,7 @@
-/* =========================================================
-   Xbox One 스킨 몸체(.controller.xbox)만 버건디 톤 적용
-   ========================================================= */
-
-/* 1. 컨트롤러 본체 영역에 버건디 색감 유도 */
 .controller.xbox {
-  background: url("https://raw.githubusercontent.com/kiwando0907/gmaepad_custom/main/base.svg") no-repeat center / contain;
-  width: 750px;
-  height: 630px;
+  filter: sepia(0.82) hue-rotate(308deg) saturate(2.1) brightness(0.68) !important;
 }
 
-/* 2. 버튼, 범퍼, 방향키, 트리거, 아날로그 스틱은 원래 색감 유지 */
 .controller.xbox .button,
 .controller.xbox .bumper,
 .controller.xbox .dpad,
